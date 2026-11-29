@@ -45,7 +45,7 @@ Ce seuil de 700 € a été fixé par un arrêté du 3 juillet 2026. Le quotient
 
 ## Ce que tu peux acheter
 
-Le pass sert pour la culture au sens large : livres, places de cinéma, concerts, spectacles, musées, instruments de musique, matériel d'arts créatifs, presse, jeux vidéo. Depuis 2026, le design, les métiers d'art et la culture scientifique et technique s'ajoutent à la liste.
+Le pass sert pour la culture au sens large : livres, places de cinéma, concerts, spectacles, musées, instruments de musique, matériel d'arts créatifs, presse, jeux vidéo. Depuis 2026, le design, les métiers d'art et la culture scientifique et technique s'ajoutent à la liste. Garde ton crédit pour ce qui est payant : les collections des musées nationaux sont déjà [gratuites pour les moins de 26 ans](/musee-gratuit-moins-de-26-ans/).
 
 Ce qui est exclu :
 
