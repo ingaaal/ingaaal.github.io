@@ -70,7 +70,7 @@ Avec un engagement de 3 mois minimum, tu paies au moins **237 €**. MAX JEUNE d
 - **Oublier de l'ajouter à ta réservation.** Si la carte n'est pas enregistrée dans ton compte ou sur le billet, tu paies plein tarif. Garde-la aussi sur toi pendant le contrôle.
 - **Prendre MAX JEUNE pour voyager le vendredi soir.** Ce sont justement les créneaux sans billet à 0 € : tu paierais 79 € par mois pour presque rien.
 
-Si tu pars étudier à l'étranger, regarde aussi l'[aide à la mobilité internationale](/aide-mobilite-internationale-etudiant/). Et pour économiser au quotidien, le [repas Crous à 1 €](/repas-crous-1-euro-tous-les-etudiants/) est ouvert à tous les étudiants.
+Si tu étudies en Île-de-France, regarde aussi le [forfait imagine R Étudiant](/forfait-imagine-r-etudiant-prix-2026-2027/) pour tes trajets du quotidien. Si tu pars étudier à l'étranger, regarde aussi l'[aide à la mobilité internationale](/aide-mobilite-internationale-etudiant/). Et pour économiser au quotidien, le [repas Crous à 1 €](/repas-crous-1-euro-tous-les-etudiants/) est ouvert à tous les étudiants.
 
 ## Questions fréquentes
 
