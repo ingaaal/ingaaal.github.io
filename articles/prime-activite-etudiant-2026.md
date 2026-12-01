@@ -21,6 +21,8 @@ Pour avoir droit à la prime d'activité quand tu es étudiant, il faut :
 
 Il existe une exception : si tu vis seul et que tu as un ou plusieurs enfants à charge, le seuil de revenus ne s'applique pas.
 
+Le RSA, lui, obéit à d'autres règles : il est en principe fermé aux étudiants, sauf deux exceptions détaillées dans notre article [RSA étudiant](/rsa-etudiant-conditions/).
+
 Ce qui compte comme revenu d'activité n'est pas pareil pour tout le monde :
 
 | Ta situation | Ce que tu touches compte-t-il ? |
