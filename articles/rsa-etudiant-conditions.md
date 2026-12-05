@@ -73,6 +73,8 @@ Tu as 24 ans. Avant de reprendre un BTS, tu as travaillé deux ans à temps plei
 
 Si tu reprends un job, ton salaire est déduit du calcul et le RSA baisse d'autant.
 
+Autre avantage : avoir droit au RSA en novembre ou en décembre te donne aussi la [prime de Noël](/prime-de-noel-etudiant/), au moins 152,45 € versés automatiquement.
+
 ## Si tu n'as droit à aucune des deux exceptions
 
 C'est le cas de la grande majorité des étudiants. D'autres aides existent :
