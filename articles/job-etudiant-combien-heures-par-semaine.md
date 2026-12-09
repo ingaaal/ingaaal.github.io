@@ -66,10 +66,12 @@ En pratique, au Smic, ça correspond à environ 27 heures par semaine. Ce seuil 
 
 ## Les erreurs qui coûtent cher
 
-- **Prendre trop d'heures en période d'examens.** Les boursiers doivent être assidus et se présenter aux examens, sinon le Crous peut demander de rembourser la bourse. Négocie tes plannings dès la signature du contrat.
+- **Prendre trop d'heures en période d'examens.** Les boursiers doivent être assidus et se présenter aux examens, sinon le Crous peut demander de rembourser la bourse. Négocie tes plannings dès la signature.
 - **Dépasser les 964 heures quand on est étranger.** Le dépassement peut entraîner un refus de renouvellement de ton titre de séjour. Tiens ton propre compteur si tu as plusieurs employeurs.
-- **Oublier de cocher l'exonération sur la déclaration d'impôts.** Sans cette option, tes salaires sont imposés normalement, même sous le plafond.
+- **Oublier de cocher l'exonération sur la déclaration d'impôts.** Sinon, tes salaires sont imposés, même sous le plafond.
 - **Ne pas déclarer ton job à la CAF.** Si tu touches l'[APL](/apl-etudiant-2026/), tes ressources entrent dans le calcul : un changement non déclaré peut se traduire par un trop-perçu à rembourser.
+
+Job en CDD : vois aussi la [prime de précarité](/prime-de-precarite-job-etudiant/).
 
 ## Questions fréquentes
 
