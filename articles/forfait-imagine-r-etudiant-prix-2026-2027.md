@@ -59,7 +59,7 @@ Côté bourse, la page officielle d'Île-de-France Mobilités parle d'une subven
 ## Les erreurs qui coûtent cher
 
 - **Rester au Navigo mois par habitude.** Si tu prends les transports toute l'année, tu paies près de trois fois plus cher qu'avec l'imagine R.
-- **Oublier le remboursement de l'employeur.** En stage ou en job, la moitié de ton abonnement doit être prise en charge : c'est un droit, pas un cadeau.
+- **Oublier le remboursement de l'employeur.** En stage ou en job, la moitié de ton abonnement doit être prise en charge : c'est un droit, pas un cadeau. Calcul et démarches dans notre article sur le [remboursement du transport en job étudiant](/remboursement-transport-job-etudiant/).
 - **Souscrire sans vérifier ton statut.** En contrat de professionnalisation, tu n'as pas droit au forfait : renseigne-toi avant de payer.
 - **Croire que le forfait est renouvelé tout seul.** Chaque année, tu dois refaire la démarche, et les aides départementales se redemandent aussi chaque saison.
 

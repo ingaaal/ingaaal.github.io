@@ -48,7 +48,7 @@ Tu travailles **12 heures par semaine** dans un supermarché, payé au Smic, de 
 
 Si tu es boursier, ça ne touche pas à ta [bourse Crous](/montant-bourse-crous-2026-2027/) : ce sont les revenus de tes parents qui comptent, pas les tiens. Côté impôts, tu te retrouves tout près du plafond d'exonération (5 405 € pour les revenus 2025, voir plus bas) : si tu ajoutes un job d'été, la partie qui dépasse sera imposable.
 
-Et 12 heures, c'est jouable : par exemple deux soirs de 3 heures en semaine et 6 heures le samedi.
+12 heures, c'est jouable : deux soirs de 3 heures et 6 heures le samedi. Ton [abonnement de transport](/remboursement-transport-job-etudiant/) est en partie remboursé.
 
 ## Impôts : jusqu'où tes salaires sont exonérés
 
