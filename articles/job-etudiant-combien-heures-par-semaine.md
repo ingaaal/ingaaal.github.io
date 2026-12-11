@@ -85,7 +85,7 @@ Ce n'est pas interdit, mais c'est lourd à côté des cours. À 20 heures au Smi
 
 **Est-ce que mon job étudiant fait baisser ma bourse ?**
 
-Non. La bourse Crous est calculée sur les revenus de tes parents, pas sur les tiens.
+Non, elle dépend des revenus de tes parents. Voir [ce qui se cumule avec la bourse](/bourse-crous-cumul-job-alternance-aides/).
 
 **À partir de combien un étudiant paie des impôts sur son salaire ?**
 

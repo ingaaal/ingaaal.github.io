@@ -74,7 +74,7 @@ Chaque mois, de septembre à juin, en général en début de mois. Le premier ve
 
 **Peut-on cumuler bourse et job étudiant ?**
 
-Oui. Tes revenus personnels ne sont pas pris en compte pour la bourse, puisque ce sont ceux de tes parents qui comptent. Attention seulement à rester assidu en cours : voici [combien d'heures tu peux travailler par semaine](/job-etudiant-combien-heures-par-semaine/).
+Oui. Tes revenus personnels ne sont pas pris en compte pour la bourse, puisque ce sont ceux de tes parents qui comptent. Attention seulement à rester assidu en cours : voici [combien d'heures tu peux travailler par semaine](/job-etudiant-combien-heures-par-semaine/). Alternance, stage, service civique : la liste complète est dans [bourse Crous : avec quoi tu peux la cumuler](/bourse-crous-cumul-job-alternance-aides/).
 
 **Peut-on cumuler la bourse avec l'APL ?**
 
