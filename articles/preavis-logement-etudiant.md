@@ -69,7 +69,7 @@ Avec un meublé au même prix, la lettre reçue le 12 avril te libère le 12 mai
 
 En résidence Crous, ton droit d'occupation court au maximum sur l'année universitaire et se termine en général le **31 août**. Le loyer est dû jusqu'à cette date. Pour partir avant, la circulaire 2026 du Cnous prévoit une **fin anticipée avec 1 mois de préavis**, que tu peux demander dès ton premier jour.
 
-Le loyer est alors calculé au prorata (1/30 par jour). Attention : si ton départ tombe en milieu de mois, tu perds ton [APL](/apl-etudiant-2026/) pour ce mois incomplet. Et si tu étais renouvelé pour l'année suivante, déposer un préavis en cours de procédure te fait perdre ton renouvellement. Les modalités pratiques varient selon les Crous : vérifie auprès de ta résidence.
+Le loyer est alors calculé au prorata (1/30 par jour). Attention : si ton départ tombe en milieu de mois, tu perds ton [APL](/apl-etudiant-2026/) pour ce mois incomplet. Et si tu étais renouvelé pour l'année suivante, déposer un préavis en cours de procédure te fait perdre ton renouvellement. Les modalités pratiques varient selon les Crous : vérifie auprès de ta résidence. Pour garder ta chambre l'année suivante, lis notre guide du [logement Crous](/logement-crous-demande-prix/).
 
 ## Le bail étudiant de 9 mois
 
