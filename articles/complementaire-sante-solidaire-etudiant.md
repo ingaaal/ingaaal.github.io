@@ -39,6 +39,7 @@ Tes ressources sont celles des 12 mois qui précèdent ta demande, sans compter 
 - Ta part de consultation chez le médecin, sans **dépassements d'honoraires**.
 - Le **tiers payant** : tu n'avances pas l'argent.
 - Pas de participation forfaitaire de 2 € ni de franchise médicale.
+- Les séances de psy **Mon soutien psy** sans reste à charge ni avance (après les 12 séances gratuites de [Santé Psy Étudiant](/psy-gratuit-etudiant-sante-psy-etudiant/)).
 - Des forfaits pour les **lunettes**, les **prothèses dentaires** et les **aides auditives**, avec des équipements « 100 % santé » à 0 €.
 
 La C2S dure **1 an**. Il faut la renouveler chaque année, entre 4 et 2 mois avant la date de fin.
