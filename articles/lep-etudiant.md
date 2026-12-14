@@ -71,7 +71,7 @@ Tu y places 1 000 € d'économies de job d'été. Si le taux restait à 2,5 % t
 
 ## Si tu n'as pas droit au LEP
 
-- **Le livret jeune**, si tu as entre 12 et 25 ans : son taux ne peut pas être inférieur à celui du Livret A (1,7 % aujourd'hui), certaines banques donnent plus, et les intérêts sont exonérés. Plafond de 1 600 €. Tu dois le fermer au plus tard le 31 décembre de l'année de tes 25 ans.
+- **Le [livret jeune](/livret-jeune-etudiant-taux-plafond/)**, si tu as entre 12 et 25 ans : son taux ne peut pas être inférieur à celui du Livret A (1,7 % aujourd'hui), certaines banques donnent plus, et les intérêts sont exonérés. Plafond de 1 600 €. Tu dois le fermer au plus tard le 31 décembre de l'année de tes 25 ans.
 - **Le Livret A ou le LDDS**, à 1,7 %, sans condition de revenus.
 
 Une fois que tu déclares seul et que tu commences à travailler, pense à refaire le point : beaucoup de jeunes salariés restent sous le plafond du LEP.
