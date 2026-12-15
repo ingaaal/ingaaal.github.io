@@ -61,7 +61,7 @@ Service-public indique que l'aide à la mobilité master se cumule avec :
 
 Elle s'ajoute aussi à ta bourse sur critères sociaux, puisqu'il faut être boursier pour l'avoir. Si tu fais ton master en alternance, regarde aussi l'[aide Mobili-Jeune](/aide-mobili-jeune-alternant/) pour ton loyer.
 
-Un petit frère ou une petite sœur boursier au lycée ? L'**aide à la mobilité Parcoursup** (500 €) suit la même logique quand on accepte une formation hors de son académie. Pour la rentrée 2026, la demande reste ouverte jusqu'au 15 janvier 2027 sur messervices.etudiant.gouv.fr.
+Un petit frère ou une petite sœur boursier au lycée ? L'[aide à la mobilité Parcoursup](/aide-mobilite-parcoursup-500-euros/) (500 €) suit la même logique quand on accepte une formation hors de son académie. Pour la rentrée 2026, la demande reste ouverte jusqu'au 15 janvier 2027 sur messervices.etudiant.gouv.fr.
 
 ## Les erreurs qui coûtent cher
 
