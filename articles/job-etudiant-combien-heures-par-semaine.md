@@ -40,7 +40,7 @@ Sur ta fiche de paie, le net représente environ 79 % du brut au niveau du Smic.
 
 Ce sont des estimations au Smic : ton salaire réel dépend de ton contrat, des heures du dimanche ou de nuit et de ta convention collective.
 
-Autre piste si tu veux un revenu régulier sans contrat de travail : le [service civique](/service-civique-etudiant-indemnite/), indemnisé au moins 619,83 € par mois pour 24 heures par semaine et cumulable avec ta bourse. Et si tu préfères facturer tes propres clients (cours particuliers, livraison, graphisme), regarde les règles du statut d'[auto-entrepreneur étudiant](/auto-entrepreneur-etudiant/).
+Autre piste, sans contrat de travail : le [service civique](/service-civique-etudiant-indemnite/), indemnisé au moins 619,83 € par mois pour 24 heures par semaine et cumulable avec ta bourse. Si tu préfères facturer tes clients (cours particuliers, livraison, graphisme), regarde les règles du statut d'[auto-entrepreneur étudiant](/auto-entrepreneur-etudiant/). Animateur en colo ? Vois l'[aide BAFA](/aide-bafa-caf-200-euros/).
 
 ## Exemple concret
 
