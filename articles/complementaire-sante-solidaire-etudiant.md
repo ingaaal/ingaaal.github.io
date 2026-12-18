@@ -76,7 +76,7 @@ Avec 12 000 € de revenus, tu passerais à 12 938,40 €. Tu serais au-dessus d
 
 ## Comment faire la demande
 
-1. Connecte-toi à ton **compte ameli** et remplis la demande de C2S en ligne. Tu peux aussi envoyer le formulaire cerfa n°12504 par courrier à ta caisse.
+1. Connecte-toi à ton **compte ameli** (pas encore créé ? Voir notre guide [sécurité sociale étudiant](/securite-sociale-etudiant-carte-vitale-medecin-traitant/)) et remplis la demande de C2S en ligne. Tu peux aussi envoyer le formulaire cerfa n°12504 par courrier à ta caisse.
 2. Déclare la composition de ton foyer et tes ressources.
 3. L'Assurance maladie a **2 mois** pour te répondre. Sans réponse au-delà, la demande est considérée comme acceptée.
 4. La C2S démarre le 1er jour du mois qui suit la décision. Pour la version payante, il faut aussi envoyer les éléments de paiement (tu as 3 mois pour le faire).
