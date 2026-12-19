@@ -41,6 +41,8 @@ Comparé à un sandwich-boisson acheté en ville, souvent autour de 7 ou 8 €, 
 
 Si tu touches aussi la [bourse Crous](/montant-bourse-crous-2026-2027/), cet argent va beaucoup plus loin : un étudiant à l'échelon 2 qui mange au Crous chaque midi ne dépense qu'environ 20 € de déjeuners sur ses 307 € de bourse mensuelle.
 
+Pour les courses du soir et du week-end, si ton budget est très serré, regarde aussi du côté des [épiceries solidaires étudiantes](/epicerie-solidaire-etudiante-agorae/), où tu paies environ 10 % du prix.
+
 ## Le revers : l'attente
 
 Le succès est au rendez-vous : plus de 5 millions de repas à 1 € ont été servis entre mai et la rentrée 2026. Dans certains restaurants, les files d'attente se sont allongées.
