@@ -60,6 +60,7 @@ Pas de garant pour signer le bail ? La [garantie Visale](/garantie-visale-etudia
 - **Oublier l'attestation de loyer** : sans elle, ton dossier reste bloqué.
 - **Ne pas déclarer un changement** : déménagement, nouvelle colocation, bourse obtenue… Sinon, la CAF peut te réclamer un trop-perçu des mois plus tard.
 - **Penser qu'un job étudiant fait tout perdre** : tant que tes revenus restent sous les plafonds, tu gardes ton aide.
+- **Oublier l'effet sur tes parents** : en touchant l'APL, tu n'es plus à leur charge pour la Caf. Dans une famille de deux enfants, ça peut couper leurs [allocations familiales](/allocations-familiales-etudiant-20-ans/) : faites le calcul avant.
 
 ## Questions fréquentes
 
