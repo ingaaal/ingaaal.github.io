@@ -58,6 +58,8 @@ Si tu as **25 ans au plus au 1er janvier** de l'année d'imposition, tes salaire
 - Au-delà du plafond, seule la partie qui dépasse est à déclarer.
 - Les gratifications de stage ont leur propre exonération, jusqu'au montant annuel du Smic (21 622 € pour 2025), et les deux se cumulent. Pour savoir combien ton stage doit te rapporter, lis notre article sur la [gratification de stage en 2026](/gratification-stage-2026-montant/).
 
+Bonus moins connu : tes heures comptent aussi pour ta retraite. En 2026, 1 803 € brut gagnés dans l'année valident un trimestre (détails dans notre article [job étudiant et trimestres de retraite](/job-etudiant-trimestres-retraite/)).
+
 ## La prime d'activité : un bonus si tu travailles beaucoup
 
 Les étudiants salariés peuvent toucher la **prime d'activité** de la CAF, mais seulement s'ils gagnent assez. Depuis juin 2026, ton salaire mensuel doit être d'au moins **1 144 €**, pendant au moins trois mois. Conditions, montants et démarche : tout est dans notre article sur la [prime d'activité étudiant](/prime-activite-etudiant-2026/).
