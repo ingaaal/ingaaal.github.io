@@ -21,7 +21,7 @@ Tu dois la payer si tu es inscrit **en formation initiale** dans un établisseme
 
 - tu es **apprenti** (contrat d'apprentissage) ;
 - tu es en **prépa (CPGE)**, au titre de ta double inscription à l'université ;
-- tu fais une **année de césure**, quelle que soit sa durée ou sa forme.
+- tu fais une **année de césure**, quelle que soit sa durée ou sa forme (voir [ce que tu gardes pendant une année de césure](/annee-de-cesure-bourse-droits-inscription/)).
 
 Tu n'es **pas concerné** si tu es :
 
