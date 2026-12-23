@@ -60,6 +60,8 @@ Au-delà de 1 600 €, le reste de ton épargne doit aller ailleurs : Livret A, 
 
 Avant 18 ans, l'ouverture demande la signature de ton représentant légal, et la fermeture aussi. La plupart des banques fixent un retrait minimum de 10 €.
 
+Pas encore de compte courant parce qu'une banque t'a refusé ? Le [droit au compte](/droit-au-compte-banque-refuse-ouvrir-compte/) oblige une banque désignée par la Banque de France à t'en ouvrir un.
+
 ## L'année de tes 25 ans
 
 Le livret jeune s'arrête l'année de ton 25e anniversaire. Tu peux demander sa fermeture toi-même jusqu'au 31 décembre ; sinon, la banque le ferme. Elle vire alors l'argent sur le compte que tu lui as indiqué. Si tu n'en as indiqué aucun, il part sur un compte d'attente, et tu dois le réclamer pour le récupérer.
