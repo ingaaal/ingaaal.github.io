@@ -77,6 +77,8 @@ Le logement est attribué pour **une année universitaire**, avec une fin fixée
 
 Tu veux partir avant la fin ? Un préavis d'un mois suffit en résidence Crous. On t'explique tout dans notre article sur le [préavis d'un logement étudiant](/preavis-logement-etudiant/).
 
+Pas de place au Crous ? Une autre piste peu chère : le [logement intergénérationnel](/logement-intergenerationnel-etudiant/), une chambre chez un senior, gratuite ou à petit prix.
+
 ## Les erreurs qui coûtent cher
 
 - **Oublier de cocher « je demande un logement » dans le DSE.** Sans ça, tu ne participes pas à la phase principale, même si tu es boursier.
