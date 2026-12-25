@@ -52,6 +52,8 @@ Comme 802,82 € est sous le seuil de 933,51 €, tu n'as pas de cotisations sal
 
 Si tu as déménagé pour ton contrat, regarde aussi l'[aide Mobili-Jeune](/aide-mobili-jeune-alternant/), qui peut payer jusqu'à 100 € de ton loyer chaque mois.
 
+À la fin de ton contrat, tes mois d'apprentissage comptent pour ouvrir des droits au chômage : voir [chômage après un job étudiant ou une alternance](/chomage-apres-job-etudiant-alternance/).
+
 ## Les erreurs qui coûtent cher
 
 - **Ne pas vérifier la date de ton changement de tranche.** Si ton employeur oublie de t'augmenter le mois qui suit ton anniversaire, réclame le rappel de salaire : c'est un minimum légal.
