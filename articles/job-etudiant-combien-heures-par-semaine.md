@@ -23,6 +23,7 @@ Quelques précisions utiles :
 
 - **Pause obligatoire** : 20 minutes au moins dès que tu travailles 6 heures d'affilée. Pour les mineurs, c'est 30 minutes après 4 h 30.
 - **Mineurs** : pas de travail de nuit entre 22 h et 6 h, et en principe pas le dimanche.
+- **Job à la fac** : le [contrat étudiant à l'université](/job-etudiant-universite-contrat-campus/) a ses propres plafonds (670 h de septembre à juin).
 - **Étudiants étrangers** : les 964 heures correspondent à 60 % de la durée légale annuelle. Le compteur démarre à la délivrance de ta carte de séjour ou à la validation de ton VLS-TS. Les Algériens ont une règle différente (50 % de la durée annuelle de la profession) et leur employeur doit demander une autorisation de travail.
 
 ## Combien tu gagnes selon tes heures
