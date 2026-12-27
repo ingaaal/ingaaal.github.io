@@ -13,7 +13,7 @@ Les montants n'ont pas bougé par rapport à l'an dernier : l'arrêté publié a
 
 ## Les montants échelon par échelon
 
-La bourse est versée en 10 mensualités, de septembre à juin. Certains étudiants la touchent aussi pendant l'été (12 mois), par exemple quand un stage ou des cours obligatoires tombent pendant les vacances.
+La bourse est versée en 10 mensualités, de septembre à juin (les dates exactes sont dans notre [calendrier de versement de la bourse](/date-versement-bourse-crous-2026-2027/)). Certains étudiants la touchent aussi pendant l'été (12 mois), par exemple quand un stage ou des cours obligatoires tombent pendant les vacances.
 
 | Échelon | Par mois | Par an (10 mois) | Par an (avec l'été) |
 |---|---|---|---|
