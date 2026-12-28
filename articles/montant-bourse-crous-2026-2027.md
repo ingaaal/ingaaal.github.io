@@ -46,7 +46,7 @@ Trois éléments comptent :
 - **Tes « points de charge ».** Tu en gagnes notamment quand d'autres enfants sont à charge dans la famille, surtout s'ils font aussi des études supérieures.
 - **La distance** entre le domicile de tes parents et ton lieu d'études : plus c'est loin, plus tu gagnes de points.
 
-Plus les revenus pris en compte sont bas et plus tu as de points, plus ton échelon est élevé. Comme les points font monter les plafonds, ne te fie pas seulement au salaire de tes parents : le simulateur officiel est le seul moyen d'être fixé.
+Plus les revenus pris en compte sont bas et plus tu as de points, plus ton échelon est élevé. Comme les points font monter les plafonds, ne te fie pas seulement au salaire de tes parents : le simulateur officiel est le seul moyen d'être fixé. Pour situer ta famille, consulte le [tableau des plafonds de revenus 2026-2027](/plafond-revenus-bourse-crous-2026-2027/), ligne par ligne selon tes points.
 
 ## Comment faire la demande
 
