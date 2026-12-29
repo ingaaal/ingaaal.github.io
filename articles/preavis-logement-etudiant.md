@@ -75,6 +75,8 @@ Le loyer est alors calculé au prorata (1/30 par jour). Attention : si ton dépa
 
 Le bail meublé étudiant de 9 mois **n'est pas reconduit automatiquement** : il s'arrête à son terme, sans que tu aies à envoyer quoi que ce soit. Si tu veux partir avant, le préavis est de 1 mois. Un bail meublé classique d'un an, lui, se renouvelle tout seul si personne ne donne congé.
 
+En [colocation](/colocation-etudiant-bail-clause-solidarite/) avec clause de solidarité, tu peux rester tenu du loyer 6 mois après ton préavis.
+
 ## Les erreurs qui coûtent cher
 
 - **Prévenir par e-mail ou par téléphone.** Ça ne compte pas : ton préavis ne démarre qu'à réception d'une lettre valable.
