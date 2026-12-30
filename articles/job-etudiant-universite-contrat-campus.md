@@ -7,7 +7,7 @@ category: Jobs
 situations: travail, bourse
 ---
 
-Ta fac peut t'embaucher directement : c'est le **contrat étudiant**, payé **au moins au Smic, soit 12,31 € brut de l'heure**, avec un plafond de **670 heures entre le 1er septembre et le 30 juin**. Bibliothèque, accueil, tutorat, aide aux étudiants handicapés : le job est sur ton campus et ses horaires sont pensés autour de tes cours.
+Ta fac peut t'embaucher directement : c'est le **contrat étudiant**, payé **au moins au Smic, soit 12,51 € brut de l'heure**, avec un plafond de **670 heures entre le 1er septembre et le 30 juin**. Bibliothèque, accueil, tutorat, aide aux étudiants handicapés : le job est sur ton campus et ses horaires sont pensés autour de tes cours.
 
 Le piège, c'est le calendrier. Les postes partent souvent à la rentrée, et l'université garde le droit de rompre ton contrat si tu sèches les cours obligatoires ou les examens.
 
@@ -45,7 +45,7 @@ Le Crous recrute aussi des étudiants (référents en résidence, ambassadeurs, 
 | Plafond de septembre à juin | 670 heures |
 | Plafond en juillet et août | 300 heures |
 | Maximum par semaine | 35 heures |
-| Salaire minimum | Smic horaire, 12,31 € brut depuis le 1er juin 2026 |
+| Salaire minimum | Smic horaire, 12,51 € brut depuis le 1er décembre 2026 |
 
 Les plafonds sont réduits au prorata si ton contrat dure moins longtemps. Tu peux signer plusieurs contrats étudiants dans l'année, dans la même fac ou dans des établissements différents, à condition de rester sous ces plafonds au total.
 
@@ -57,10 +57,10 @@ Pour les autres jobs hors campus, les limites sont différentes : on les détail
 
 Tu es recruté comme moniteur en bibliothèque universitaire, **10 heures par semaine pendant 30 semaines**, d'octobre à mai. Ça fait 300 heures, bien en dessous des 670 autorisées.
 
-- Par semaine : 10 × 12,31 € = **123,10 € brut**
-- Sur l'année : 300 × 12,31 € = **3 693 € brut**
+- Par semaine : 10 × 12,51 € = **125,10 € brut**
+- Sur l'année : 300 × 12,51 € = **3 753 € brut**
 
-Si tu utilisais tout le plafond (670 h de septembre à juin), tu toucherais au moins **8 247,70 € brut**. Ces calculs sont faits au Smic ; ton contrat peut prévoir un taux plus élevé.
+Si tu utilisais tout le plafond (670 h de septembre à juin), tu toucherais au moins **8 381,70 € brut**. Ces calculs sont faits au Smic ; ton contrat peut prévoir un taux plus élevé.
 
 Attention au délai de paiement : dans certaines universités, tu déclares tes heures chaque mois et le salaire arrive avec un décalage. À l'université Marie et Louis Pasteur (Besançon), par exemple, la paie tombe deux mois après la déclaration. Demande la règle de ta fac avant de compter sur ce salaire pour ton loyer.
 
@@ -92,7 +92,7 @@ Si tu gagnes assez, tu peux aussi toucher la [prime d'activité](/prime-activite
 
 **Combien est payé un job étudiant à l'université ?**
 
-Au moins le Smic horaire, soit 12,31 € brut de l'heure depuis le 1er juin 2026. Certains postes sont payés un peu plus.
+Au moins le Smic horaire, soit 12,51 € brut de l'heure depuis le 1er décembre 2026. Certains postes sont payés un peu plus.
 
 **Est-ce qu'un boursier peut travailler à la fac ?**
 
@@ -103,5 +103,5 @@ Oui. La bourse sur critères sociaux se cumule avec un emploi, contrat étudiant
 Sur le site ou l'ENT de ton université (rubrique emploi étudiant), au service de la vie étudiante, et sur Jobaviz pour les offres du Crous.
 
 <div class="sources"><h2>Sources</h2>
-[Amue, « Guide du contractuel étudiant » (2021)](https://testamuehttps.amue.fr/fileadmin/amue/ressources-humaines/actualites/2021/Guide_Contractuel_Etudiant.pdf) ; [Université Marie et Louis Pasteur, « Le contrat étudiant » (guide 2025)](https://www.umlp.fr/sites/default/files/guide_contrat_etudiant_umlp_2025_0.pdf) ; [CIDJ, « Jobs à l'université : les candidatures, c'est maintenant ! », mai 2024](https://www.cidj.com/actualite/jobs-a-l-universite-les-candidatures-c-est-maintenant) ; [Service-Public, « Salaire minimum » (Smic au 1er juin 2026)](https://www.service-public.gouv.fr/particuliers/actualites/A18916) ; [Université Grenoble Alpes, fiche « Job étudiant », mise à jour du 8 juillet 2026](https://etudiant.univ-grenoble-alpes.fr/medias/fichier/fiche-job-06-2026_1784195278563-pdf) ; [L'Étudiant, « Job étudiant : comment travailler sur son campus », septembre 2023](https://www.letudiant.fr/jobsstages/job-etudiant-comment-travailler-sur-son-campus.html) ; [Justice.fr, « Un étudiant peut-il cumuler la bourse sur critères sociaux avec un emploi ou une autre aide ? »](https://www.justice.fr/fiche/etudiant-cumuler-bourse-criteres-sociaux-emploi-aide).
+[Amue, « Guide du contractuel étudiant » (2021)](https://testamuehttps.amue.fr/fileadmin/amue/ressources-humaines/actualites/2021/Guide_Contractuel_Etudiant.pdf) ; [Université Marie et Louis Pasteur, « Le contrat étudiant » (guide 2025)](https://www.umlp.fr/sites/default/files/guide_contrat_etudiant_umlp_2025_0.pdf) ; [CIDJ, « Jobs à l'université : les candidatures, c'est maintenant ! », mai 2024](https://www.cidj.com/actualite/jobs-a-l-universite-les-candidatures-c-est-maintenant) ; [Service-Public, « Salaire minimum » (Smic au 1er décembre 2026)](https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr) ; [Université Grenoble Alpes, fiche « Job étudiant », mise à jour du 8 juillet 2026](https://etudiant.univ-grenoble-alpes.fr/medias/fichier/fiche-job-06-2026_1784195278563-pdf) ; [L'Étudiant, « Job étudiant : comment travailler sur son campus », septembre 2023](https://www.letudiant.fr/jobsstages/job-etudiant-comment-travailler-sur-son-campus.html) ; [Justice.fr, « Un étudiant peut-il cumuler la bourse sur critères sociaux avec un emploi ou une autre aide ? »](https://www.justice.fr/fiche/etudiant-cumuler-bourse-criteres-sociaux-emploi-aide).
 </div>

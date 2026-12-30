@@ -53,15 +53,15 @@ Le contrat d'extra y donne droit aussi. La seule situation où tu ne la touches 
 
 ## Exemple chiffré : job de Noël ou CDD à l'année
 
-Depuis le 1er juin 2026, le Smic horaire est de **12,31 € brut**.
+Depuis le 1er décembre 2026, le Smic horaire est de [**12,51 € brut**](/smic-2027-job-etudiant-salaire-net/).
 
-**Cas 1 : renfort pendant les vacances de Noël.** Tu travailles 2 semaines à 35 heures dans un magasin, payé au Smic, pendant tes vacances universitaires. Tu gagnes 70 h × 12,31 € = **861,70 € brut**.
+**Cas 1 : renfort pendant les vacances de Noël.** Tu travailles 2 semaines à 35 heures dans un magasin, payé au Smic, pendant tes vacances universitaires. Tu gagnes 70 h × 12,51 € = **875,70 € brut**.
 - Prime de précarité : 0 €, puisque c'est un job de vacances.
-- Congés payés : au moins **86,17 € brut** en plus.
+- Congés payés : au moins **87,57 € brut** en plus.
 
-**Cas 2 : CDD de 3 mois pendant le semestre.** Tu fais 10 heures par semaine pendant 13 semaines, au Smic, pour remplacer un salarié absent. Tu gagnes 130 h × 12,31 € = **1 600,30 € brut**.
-- Prime de précarité : **160,03 € brut** (10 %), si aucune autre exclusion ne s'applique et que ta convention ne la limite pas à 6 %.
-- Congés payés : au moins **160,03 € brut** en plus.
+**Cas 2 : CDD de 3 mois pendant le semestre.** Tu fais 10 heures par semaine pendant 13 semaines, au Smic, pour remplacer un salarié absent. Tu gagnes 130 h × 12,51 € = **1 626,30 € brut**.
+- Prime de précarité : **162,63 € brut** (10 %), si aucune autre exclusion ne s'applique et que ta convention ne la limite pas à 6 %.
+- Congés payés : au moins **162,63 € brut** en plus.
 
 Soit au moins 320 € brut en plus du salaire. Pour savoir combien d'heures tu peux caser à côté des cours, lis notre article [job étudiant : combien d'heures par semaine](/job-etudiant-combien-heures-par-semaine/).
 
@@ -93,5 +93,5 @@ Oui. Il n'existe pas de durée minimale : l'indemnité compensatrice est versée
 Ce que tu gagnes en job peut aussi te faire toucher la [prime d'activité](/prime-activite-etudiant-2026/) si tu dépasses le seuil de revenus, et un stage obéit à d'autres règles : vois la [gratification de stage](/gratification-stage-2026-montant/).
 
 <div class="sources"><h2>Sources</h2>
-[Service-public.gouv.fr (Entreprendre), « Fin d'un contrat à durée déterminée (CDD) »](https://entreprendre.service-public.gouv.fr/vosdroits/F31210) ; [Code du travail numérique, article L1243-10](https://code.travail.gouv.fr/code-du-travail/l1243-10) ; [Code du travail numérique, « Le salarié a-t-il droit à des congés payés pendant un CDD ? »](https://code.travail.gouv.fr/fiche-service-public/avez-vous-le-droit-a-des-conges-payes-pendant-votre-cdd) ; [Service-public.gouv.fr (Entreprendre), « Embauche en contrat d'extra (CDD d'usage) »](https://entreprendre.service-public.gouv.fr/vosdroits/F33693?profil=societe) ; [Service-public.gouv.fr (Entreprendre), « Dans quel secteur peut-on recourir au CDD d'usage ou au CDD temporaire (intérim) ? »](https://entreprendre.service-public.gouv.fr/vosdroits/F32476?profil=tout) ; [Code du travail numérique, « Le contrat à durée déterminée d'usage (CDDU) »](https://code.travail.gouv.fr/fiche-ministere-travail/le-contrat-a-duree-determinee-dusage) ; [Service-public.gouv.fr, « Le Smic va augmenter le 1er juin », 18 mai 2026](https://www.service-public.gouv.fr/particuliers/actualites/A18916?lang=fr) ; [LégiSocial, « Exclusion de l'indemnité de précarité pour les étudiants : la CJUE confirme l'avis du Conseil constitutionnel », octobre 2015](https://www.legisocial.fr/actualites-sociales/1650-exclusion-de-lindemnite-de-precarite-pour-les-etudiants-la-cjue-confirme-lavis-du-conseil-constitutionnel.html).
+[Service-public.gouv.fr (Entreprendre), « Fin d'un contrat à durée déterminée (CDD) »](https://entreprendre.service-public.gouv.fr/vosdroits/F31210) ; [Code du travail numérique, article L1243-10](https://code.travail.gouv.fr/code-du-travail/l1243-10) ; [Code du travail numérique, « Le salarié a-t-il droit à des congés payés pendant un CDD ? »](https://code.travail.gouv.fr/fiche-service-public/avez-vous-le-droit-a-des-conges-payes-pendant-votre-cdd) ; [Service-public.gouv.fr (Entreprendre), « Embauche en contrat d'extra (CDD d'usage) »](https://entreprendre.service-public.gouv.fr/vosdroits/F33693?profil=societe) ; [Service-public.gouv.fr (Entreprendre), « Dans quel secteur peut-on recourir au CDD d'usage ou au CDD temporaire (intérim) ? »](https://entreprendre.service-public.gouv.fr/vosdroits/F32476?profil=tout) ; [Code du travail numérique, « Le contrat à durée déterminée d'usage (CDDU) »](https://code.travail.gouv.fr/fiche-ministere-travail/le-contrat-a-duree-determinee-dusage) ; [Service-public.gouv.fr, actualité sur la hausse du Smic au 1er décembre 2026, 26 novembre 2026](https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr) ; [LégiSocial, « Exclusion de l'indemnité de précarité pour les étudiants : la CJUE confirme l'avis du Conseil constitutionnel », octobre 2015](https://www.legisocial.fr/actualites-sociales/1650-exclusion-de-lindemnite-de-precarite-pour-les-etudiants-la-cjue-confirme-lavis-du-conseil-constitutionnel.html).
 </div>

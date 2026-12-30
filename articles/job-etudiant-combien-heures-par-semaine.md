@@ -28,16 +28,16 @@ Quelques précisions utiles :
 
 ## Combien tu gagnes selon tes heures
 
-Depuis le 1er juin 2026, le Smic horaire est de **12,31 € brut**. Si tu as 18 ans ou plus, ton employeur ne peut pas te payer moins. Avant 18 ans et avec moins de 6 mois d'expérience, un abattement est possible : 10 % entre 17 et 18 ans, 20 % avant 17 ans.
+Depuis le 1er décembre 2026, le [Smic](/smic-2027-job-etudiant-salaire-net/) horaire est de **12,51 € brut**. Si tu as 18 ans ou plus, ton employeur ne peut pas te payer moins. Avant 18 ans et avec moins de 6 mois d'expérience, un abattement est possible : 10 % entre 17 et 18 ans, 20 % avant 17 ans.
 
 Sur ta fiche de paie, le net représente environ 79 % du brut au niveau du Smic. Voici des ordres de grandeur, calculés sur une moyenne de 4,33 semaines par mois :
 
 | Heures par semaine | Brut par mois (environ) | Net par mois (environ) |
 |---|---|---|
-| 8 h | 427 € | 338 € |
-| 12 h | 640 € | 507 € |
-| 15 h | 800 € | 633 € |
-| 20 h | 1 067 € | 845 € |
+| 8 h | 434 € | 343 € |
+| 12 h | 651 € | 515 € |
+| 15 h | 813 € | 644 € |
+| 20 h | 1 084 € | 858 € |
 
 Ce sont des estimations au Smic : ton salaire réel dépend de ton contrat, des heures du dimanche ou de nuit et de ta convention collective.
 
@@ -45,7 +45,7 @@ Autre piste, sans contrat de travail : le [service civique](/service-civique-etu
 
 ## Exemple concret
 
-Tu travailles **12 heures par semaine** dans un supermarché, payé au Smic, de septembre à juin. Ça te fait environ **507 € net par mois**, donc un peu plus de 5 000 € sur 10 mois.
+Tu travailles **12 heures par semaine** dans un supermarché, payé au Smic, de septembre à juin. Ça te fait environ **515 € net par mois**, donc un peu plus de 5 000 € sur 10 mois.
 
 Si tu es boursier, ça ne touche pas à ta [bourse Crous](/montant-bourse-crous-2026-2027/) : ce sont les revenus de tes parents qui comptent, pas les tiens. Côté impôts, tu te retrouves tout près du plafond d'exonération (5 405 € pour les revenus 2025, voir plus bas) : si tu ajoutes un job d'été, la partie qui dépasse sera imposable.
 
@@ -84,7 +84,7 @@ Un étudiant français majeur peut travailler jusqu'à 48 heures sur une semaine
 
 **Un job étudiant de 20 heures par semaine, c'est trop ?**
 
-Ce n'est pas interdit, mais c'est lourd à côté des cours. À 20 heures au Smic, tu gagnes environ 845 € net par mois : vérifie que ton emploi du temps et tes examens suivent.
+Ce n'est pas interdit, mais c'est lourd à côté des cours. À 20 heures au Smic, tu gagnes environ 858 € net par mois : vérifie que ton emploi du temps et tes examens suivent.
 
 **Est-ce que mon job étudiant fait baisser ma bourse ?**
 
@@ -95,5 +95,5 @@ Non, elle dépend des revenus de tes parents. Voir [ce qui se cumule avec la bou
 Si tu as 25 ans au plus au 1er janvier, tes salaires sont exonérés jusqu'à 3 fois le Smic mensuel par an (5 405 € pour les revenus 2025), à condition de choisir l'option sur la déclaration.
 
 <div class="sources"><h2>Sources</h2>
-service-public.gouv.fr, « Durée du travail d'un salarié du secteur privé à temps plein » (F1911) ; service-public.gouv.fr, « Durée du travail d'un jeune de moins de 18 ans » (F2216) ; service-public.gouv.fr, « Un étudiant non européen peut-il travailler en France ? » (F2713) ; service-public.gouv.fr, « Le Smic va augmenter le 1er juin » (actualité A18916, 2026) ; impots.gouv.fr, « Mon enfant est étudiant. Doit-il payer des impôts sur les revenus qu'il a perçus ? » ; Cnaf, instruction technique IT 2026-157 du 2 juillet 2026 (seuil de la prime d'activité) ; Caf de la Haute-Garonne, « La prime d'activité, c'est aussi pour les étudiants salariés, apprentis ou stagiaires » ; La finance pour tous, « Une rémunération minimale obligatoire pour les jobs étudiants ».
+service-public.gouv.fr, « Durée du travail d'un salarié du secteur privé à temps plein » (F1911) ; service-public.gouv.fr, « Durée du travail d'un jeune de moins de 18 ans » (F2216) ; service-public.gouv.fr, « Un étudiant non européen peut-il travailler en France ? » (F2713) ; [service-public.gouv.fr, actualité sur la hausse du Smic au 1er décembre 2026 (A17008)](https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr) ; impots.gouv.fr, « Mon enfant est étudiant. Doit-il payer des impôts sur les revenus qu'il a perçus ? » ; Cnaf, instruction technique IT 2026-157 du 2 juillet 2026 (seuil de la prime d'activité) ; Caf de la Haute-Garonne, « La prime d'activité, c'est aussi pour les étudiants salariés, apprentis ou stagiaires » ; La finance pour tous, « Une rémunération minimale obligatoire pour les jobs étudiants ».
 </div>
