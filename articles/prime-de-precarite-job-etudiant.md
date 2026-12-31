@@ -90,6 +90,8 @@ Au moins 10 % de la rémunération brute totale du contrat, ou 6 % si une conven
 
 Oui. Il n'existe pas de durée minimale : l'indemnité compensatrice est versée à la fin du contrat, même très court.
 
+Avant de signer, vérifie aussi la durée de ta [période d'essai](/periode-essai-job-etudiant/) : 1 jour par semaine de CDD, 2 semaines au plus pour un contrat de 6 mois ou moins.
+
 Ce que tu gagnes en job peut aussi te faire toucher la [prime d'activité](/prime-activite-etudiant-2026/) si tu dépasses le seuil de revenus, et un stage obéit à d'autres règles : vois la [gratification de stage](/gratification-stage-2026-montant/).
 
 <div class="sources"><h2>Sources</h2>
