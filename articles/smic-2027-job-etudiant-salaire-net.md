@@ -67,7 +67,7 @@ Le Smic est revalorisé chaque année au **1er janvier**, en fonction de l'infla
 
 - **Confondre brut et net.** Une annonce à « 12,51 € de l'heure » parle de brut. Ce qui arrive sur ton compte, c'est autour de 9,90 €. Fais tes calculs de budget sur le net.
 - **Ne pas vérifier ta fiche de paie de décembre.** La hausse s'applique aux heures travaillées depuis le 1er décembre 2026. Si ton taux horaire affiche encore 12,31 €, signale-le à ton employeur et demande la régularisation.
-- **Accepter moins que le Smic quand tu es majeur.** Un employeur ne peut pas te payer moins sous prétexte que tu es étudiant, ou en période d'essai. Seuls les mineurs sans expérience peuvent avoir un abattement.
+- **Accepter moins que le Smic quand tu es majeur.** Un employeur ne peut pas te payer moins sous prétexte que tu es étudiant, ou en période d'essai. Seuls les mineurs sans expérience peuvent avoir un abattement. Pour garder des enfants chez des particuliers, le minimum est même un peu plus haut que le Smic : voir notre article sur le [baby-sitting étudiant](/baby-sitting-etudiant-salaire-cesu-pajemploi/).
 - **Oublier l'exonération d'impôt.** Si tu as 25 ans au plus au 1er janvier, tes salaires de job peuvent être exonérés jusqu'à 3 fois le Smic mensuel par an, mais seulement si tu coches l'option sur ta déclaration (ou celle de tes parents, voir le [rattachement au foyer fiscal](/rattachement-foyer-fiscal-etudiant/)). Le mode d'emploi complet est dans notre article [job étudiant et impôts](/job-etudiant-impot-exoneration/).
 
 Et si tu gagnes beaucoup grâce à ton job ou ton alternance, regarde si tu as droit à la [prime d'activité](/prime-activite-etudiant-2026/) : elle n'est jamais versée sans demande.
